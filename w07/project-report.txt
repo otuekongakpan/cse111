@@ -1,0 +1,48 @@
+Student Project Report
+
+Do the following:
+
+1. In the table below, list the dates, amount of time spent, and
+description of the work that you did on your project. Follow the example
+that is in the first row of the table below. Include the time you spent
+doing any of the following:
+    a. discussing your project with your teacher, tutor, or fellow students
+    b. researching by reading articles and watching applicable videos
+    c. designing your project by drawing diagrams and other applicable documents
+    d. writing experimental code
+    d. writing code for your project
+    e. writing test functions
+    f. debugging your code
+    g. any other activity that helped you complete your project
+
+=============Example====================
+            Time Spent
+   Date       (hours)   Description of Work
+----------  ----------  -------------------------
+2025-10-01      .5     Selected the project to work on
+2025-10-01      1      Worked out the functions and modules to use 
+2025-10-04      1      Researched about API's, requests and JSON and how it could be applied in my project
+2025-10-05      .5     Discussed my project with my course mates
+2025-10-05      1      Watched videos on how to fetch API's and use them
+2025-10-06      .5     Setting up environment
+2025-10-06      1.5      Wrote experimental code for functions
+2025-10-11      .5     Completed code for get_data_from_api function
+2025-10-11      1      Researched how to utilize pytest for API related testing
+2025-10-11      1      Completed code for test_get_data_from_api and it runs correctly
+2025-10-12      1      Completed code for parse_weather_data function
+2025-10-12      1      Completed code for test_parse_weather_data and it runs correctly
+2025-10-12      1      Completed code for format_weather_output function
+2025-10-13      .5     Completed code for save_data_to_file function
+2025-10-13      1      Completed code for remaining test functions
+2025-10-13      .5     Completed code for main function
+2025-10-13      .5     Checked for logical errors and debugged errors
+
+
+
+=============Example====================
+
+
+
+2. In Canvas, submit this completed text file, your Python program, your
+Python test file, and any project data files such as .txt and .csv files and
+link to video walkthrough if needed.
